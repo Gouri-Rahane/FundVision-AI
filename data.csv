@@ -1,0 +1,501 @@
+fund_name,date,nav,returns,Risk
+SBI Bluechip Fund,2023-01-01,100.5,-0.33,Medium
+SBI Bluechip Fund,2023-01-02,100.36,-1.11,Low
+SBI Bluechip Fund,2023-01-03,101.01,-1.52,Medium
+SBI Bluechip Fund,2023-01-04,102.53,-0.65,Low
+SBI Bluechip Fund,2023-01-05,102.3,1.77,High
+SBI Bluechip Fund,2023-01-06,102.06,-0.71,Low
+SBI Bluechip Fund,2023-01-07,103.64,0.08,Low
+SBI Bluechip Fund,2023-01-08,104.41,0.81,Low
+SBI Bluechip Fund,2023-01-09,103.94,-0.55,High
+SBI Bluechip Fund,2023-01-10,104.48,1.89,High
+SBI Bluechip Fund,2023-01-11,104.02,1.85,Low
+SBI Bluechip Fund,2023-01-12,103.55,-0.99,Low
+SBI Bluechip Fund,2023-01-13,103.79,-0.01,Medium
+SBI Bluechip Fund,2023-01-14,101.88,-0.8,Low
+SBI Bluechip Fund,2023-01-15,100.16,-0.86,Medium
+SBI Bluechip Fund,2023-01-16,99.59,-1.85,Low
+SBI Bluechip Fund,2023-01-17,98.58,0.44,Medium
+SBI Bluechip Fund,2023-01-18,98.89,0.01,High
+SBI Bluechip Fund,2023-01-19,97.99,-1.79,Low
+SBI Bluechip Fund,2023-01-20,96.57,-0.89,Low
+SBI Bluechip Fund,2023-01-21,98.04,1.63,Low
+SBI Bluechip Fund,2023-01-22,97.81,-1.04,Low
+SBI Bluechip Fund,2023-01-23,97.88,-1.42,Medium
+SBI Bluechip Fund,2023-01-24,96.46,-0.04,Low
+SBI Bluechip Fund,2023-01-25,95.91,1.94,High
+SBI Bluechip Fund,2023-01-26,96.02,-1.03,High
+SBI Bluechip Fund,2023-01-27,94.87,0.69,Low
+SBI Bluechip Fund,2023-01-28,95.25,1.05,High
+SBI Bluechip Fund,2023-01-29,94.65,-1.05,Low
+SBI Bluechip Fund,2023-01-30,94.36,0.91,Low
+SBI Bluechip Fund,2023-01-31,93.75,-0.53,High
+SBI Bluechip Fund,2023-02-01,95.61,0.53,Low
+SBI Bluechip Fund,2023-02-02,95.59,0.53,High
+SBI Bluechip Fund,2023-02-03,94.53,0.14,Medium
+SBI Bluechip Fund,2023-02-04,95.36,-1.64,Low
+SBI Bluechip Fund,2023-02-05,94.14,1.34,Medium
+SBI Bluechip Fund,2023-02-06,94.35,-0.72,High
+SBI Bluechip Fund,2023-02-07,92.39,-1.25,Medium
+SBI Bluechip Fund,2023-02-08,91.06,-1.84,Medium
+SBI Bluechip Fund,2023-02-09,91.25,0.36,High
+SBI Bluechip Fund,2023-02-10,91.99,0.71,Medium
+SBI Bluechip Fund,2023-02-11,92.16,-1.93,Medium
+SBI Bluechip Fund,2023-02-12,92.05,0.05,High
+SBI Bluechip Fund,2023-02-13,91.75,-1.09,Medium
+SBI Bluechip Fund,2023-02-14,90.27,0.58,High
+SBI Bluechip Fund,2023-02-15,89.55,-1.3,Medium
+SBI Bluechip Fund,2023-02-16,89.09,0.76,High
+SBI Bluechip Fund,2023-02-17,90.15,-0.45,High
+SBI Bluechip Fund,2023-02-18,90.49,1.75,Medium
+SBI Bluechip Fund,2023-02-19,88.73,-1.45,Medium
+SBI Bluechip Fund,2023-02-20,89.05,-0.64,Medium
+SBI Bluechip Fund,2023-02-21,88.67,-1.55,Low
+SBI Bluechip Fund,2023-02-22,87.99,1.7,Low
+SBI Bluechip Fund,2023-02-23,88.6,1.51,Low
+SBI Bluechip Fund,2023-02-24,89.63,-0.97,High
+SBI Bluechip Fund,2023-02-25,90.56,0.64,Medium
+SBI Bluechip Fund,2023-02-26,89.72,1.27,High
+SBI Bluechip Fund,2023-02-27,89.41,0.22,Low
+SBI Bluechip Fund,2023-02-28,89.75,0.12,Medium
+SBI Bluechip Fund,2023-03-01,90.72,-1.03,High
+SBI Bluechip Fund,2023-03-02,90.24,-1.63,Medium
+SBI Bluechip Fund,2023-03-03,90.06,1.59,High
+SBI Bluechip Fund,2023-03-04,88.95,1.6,Medium
+SBI Bluechip Fund,2023-03-05,87.75,0.53,Low
+SBI Bluechip Fund,2023-03-06,88.57,-0.64,Low
+SBI Bluechip Fund,2023-03-07,89.92,-0.6,Medium
+SBI Bluechip Fund,2023-03-08,89.85,0.9,High
+SBI Bluechip Fund,2023-03-09,90.85,1.59,Low
+SBI Bluechip Fund,2023-03-10,91.22,1.55,Low
+SBI Bluechip Fund,2023-03-11,90.57,1.12,Low
+SBI Bluechip Fund,2023-03-12,90.93,0.57,Medium
+SBI Bluechip Fund,2023-03-13,92.47,-1.66,Medium
+SBI Bluechip Fund,2023-03-14,92.43,-1.35,High
+SBI Bluechip Fund,2023-03-15,94,1.59,High
+SBI Bluechip Fund,2023-03-16,91.38,0.43,High
+SBI Bluechip Fund,2023-03-17,92.2,-1.96,Medium
+SBI Bluechip Fund,2023-03-18,92.29,-1.59,Medium
+SBI Bluechip Fund,2023-03-19,91.99,0.65,High
+SBI Bluechip Fund,2023-03-20,92.08,-1.98,High
+SBI Bluechip Fund,2023-03-21,90.09,-1.36,Medium
+SBI Bluechip Fund,2023-03-22,89.87,0.19,High
+SBI Bluechip Fund,2023-03-23,90.23,0.77,Low
+SBI Bluechip Fund,2023-03-24,91.71,0.61,Medium
+SBI Bluechip Fund,2023-03-25,91.19,-1.1,High
+SBI Bluechip Fund,2023-03-26,90.38,0.85,Medium
+SBI Bluechip Fund,2023-03-27,89.88,-1.05,Low
+SBI Bluechip Fund,2023-03-28,90.8,-0.7,Medium
+SBI Bluechip Fund,2023-03-29,91.12,0.99,Medium
+SBI Bluechip Fund,2023-03-30,90.59,0.6,Medium
+SBI Bluechip Fund,2023-03-31,91.11,1.4,Medium
+SBI Bluechip Fund,2023-04-01,91.2,0.63,Low
+SBI Bluechip Fund,2023-04-02,92.17,0.27,Medium
+SBI Bluechip Fund,2023-04-03,91.47,-1.63,Medium
+SBI Bluechip Fund,2023-04-04,91.14,-0.53,High
+SBI Bluechip Fund,2023-04-05,90.75,-0.94,Medium
+SBI Bluechip Fund,2023-04-06,89.29,-1.02,High
+SBI Bluechip Fund,2023-04-07,89.58,1.89,Low
+SBI Bluechip Fund,2023-04-08,89.84,-0.43,Low
+SBI Bluechip Fund,2023-04-09,89.85,1.57,Low
+SBI Bluechip Fund,2023-04-10,89.62,0.52,Low
+HDFC Top 100 Fund,2023-01-01,101.21,-0.3,Low
+HDFC Top 100 Fund,2023-01-02,101.06,-1.11,Low
+HDFC Top 100 Fund,2023-01-03,100.68,-0.41,Medium
+HDFC Top 100 Fund,2023-01-04,99.39,1.57,Medium
+HDFC Top 100 Fund,2023-01-05,98.63,-1.41,High
+HDFC Top 100 Fund,2023-01-06,99.05,0.05,Low
+HDFC Top 100 Fund,2023-01-07,97.74,-1.07,Low
+HDFC Top 100 Fund,2023-01-08,95.75,0.33,Medium
+HDFC Top 100 Fund,2023-01-09,94.89,1.45,Low
+HDFC Top 100 Fund,2023-01-10,95.73,1.52,Medium
+HDFC Top 100 Fund,2023-01-11,97.52,-1.05,Low
+HDFC Top 100 Fund,2023-01-12,96.84,1.63,High
+HDFC Top 100 Fund,2023-01-13,95.29,0.37,Low
+HDFC Top 100 Fund,2023-01-14,94.95,-0.6,Low
+HDFC Top 100 Fund,2023-01-15,95.13,0.83,Medium
+HDFC Top 100 Fund,2023-01-16,95.71,-0.07,Low
+HDFC Top 100 Fund,2023-01-17,97.84,-0.49,Low
+HDFC Top 100 Fund,2023-01-18,98.07,0.82,Medium
+HDFC Top 100 Fund,2023-01-19,99.72,-1.01,High
+HDFC Top 100 Fund,2023-01-20,99.26,-0.68,High
+HDFC Top 100 Fund,2023-01-21,99.35,-0.26,Medium
+HDFC Top 100 Fund,2023-01-22,98.76,-0.99,Medium
+HDFC Top 100 Fund,2023-01-23,98.08,-0.38,Medium
+HDFC Top 100 Fund,2023-01-24,97.81,0.29,Medium
+HDFC Top 100 Fund,2023-01-25,97.53,0.96,Medium
+HDFC Top 100 Fund,2023-01-26,96.93,1.07,High
+HDFC Top 100 Fund,2023-01-27,96.38,1.29,High
+HDFC Top 100 Fund,2023-01-28,97.48,0.98,Medium
+HDFC Top 100 Fund,2023-01-29,99.59,0.72,Low
+HDFC Top 100 Fund,2023-01-30,99.09,-1.05,Medium
+HDFC Top 100 Fund,2023-01-31,98.77,-0.4,Low
+HDFC Top 100 Fund,2023-02-01,99.29,-0.09,Medium
+HDFC Top 100 Fund,2023-02-02,102.48,-1.67,Medium
+HDFC Top 100 Fund,2023-02-03,102.56,0.11,High
+HDFC Top 100 Fund,2023-02-04,103.53,-0.25,Low
+HDFC Top 100 Fund,2023-02-05,105.08,1.21,Low
+HDFC Top 100 Fund,2023-02-06,105.42,1.91,High
+HDFC Top 100 Fund,2023-02-07,106.35,0.22,High
+HDFC Top 100 Fund,2023-02-08,106.96,-0.71,High
+HDFC Top 100 Fund,2023-02-09,107.99,-1.83,High
+HDFC Top 100 Fund,2023-02-10,106.95,1.7,Low
+HDFC Top 100 Fund,2023-02-11,107.16,1.68,Low
+HDFC Top 100 Fund,2023-02-12,107.64,-0.99,Medium
+HDFC Top 100 Fund,2023-02-13,108.11,0.78,Medium
+HDFC Top 100 Fund,2023-02-14,109.24,-1.7,High
+HDFC Top 100 Fund,2023-02-15,109.69,-1.34,High
+HDFC Top 100 Fund,2023-02-16,108.55,-1.13,High
+HDFC Top 100 Fund,2023-02-17,109.14,-0.82,Medium
+HDFC Top 100 Fund,2023-02-18,108.25,1.98,Medium
+HDFC Top 100 Fund,2023-02-19,107.55,0.79,Medium
+HDFC Top 100 Fund,2023-02-20,107.14,-0.46,Medium
+HDFC Top 100 Fund,2023-02-21,107.02,0.95,Medium
+HDFC Top 100 Fund,2023-02-22,105.48,1.66,Medium
+HDFC Top 100 Fund,2023-02-23,106.6,1.83,Medium
+HDFC Top 100 Fund,2023-02-24,105.44,-1.77,High
+HDFC Top 100 Fund,2023-02-25,107.01,-0.42,High
+HDFC Top 100 Fund,2023-02-26,105.89,-1.57,High
+HDFC Top 100 Fund,2023-02-27,107.17,-0.66,High
+HDFC Top 100 Fund,2023-02-28,107.14,-1.32,Medium
+HDFC Top 100 Fund,2023-03-01,105.42,0.59,Low
+HDFC Top 100 Fund,2023-03-02,104.38,-0.45,Medium
+HDFC Top 100 Fund,2023-03-03,105.71,-1.08,Low
+HDFC Top 100 Fund,2023-03-04,106.16,-0.94,High
+HDFC Top 100 Fund,2023-03-05,106.08,-0.56,Medium
+HDFC Top 100 Fund,2023-03-06,103.86,-0.96,High
+HDFC Top 100 Fund,2023-03-07,105.25,-0.19,Medium
+HDFC Top 100 Fund,2023-03-08,107.12,-1.87,High
+HDFC Top 100 Fund,2023-03-09,108.81,-0.88,Low
+HDFC Top 100 Fund,2023-03-10,108.19,-0.36,Low
+HDFC Top 100 Fund,2023-03-11,108.58,0.41,Low
+HDFC Top 100 Fund,2023-03-12,109.07,-0.92,Medium
+HDFC Top 100 Fund,2023-03-13,107.54,-1.47,Low
+HDFC Top 100 Fund,2023-03-14,107.72,-1.7,Medium
+HDFC Top 100 Fund,2023-03-15,108.79,1.76,Low
+HDFC Top 100 Fund,2023-03-16,109.56,-0.33,Low
+HDFC Top 100 Fund,2023-03-17,108.45,0.32,Medium
+HDFC Top 100 Fund,2023-03-18,107.58,1.68,Medium
+HDFC Top 100 Fund,2023-03-19,108.37,-1.67,Low
+HDFC Top 100 Fund,2023-03-20,109.01,1.51,Medium
+HDFC Top 100 Fund,2023-03-21,106.75,0.21,Low
+HDFC Top 100 Fund,2023-03-22,104.3,-1.34,Medium
+HDFC Top 100 Fund,2023-03-23,104.22,-0.35,High
+HDFC Top 100 Fund,2023-03-24,103.63,1.11,High
+HDFC Top 100 Fund,2023-03-25,103.33,-0.08,High
+HDFC Top 100 Fund,2023-03-26,102.92,1.94,High
+HDFC Top 100 Fund,2023-03-27,103.9,-0.49,High
+HDFC Top 100 Fund,2023-03-28,104.01,1,Low
+HDFC Top 100 Fund,2023-03-29,104.28,-0.43,High
+HDFC Top 100 Fund,2023-03-30,102.93,1.32,High
+HDFC Top 100 Fund,2023-03-31,99.57,0.28,High
+HDFC Top 100 Fund,2023-04-01,100.69,-1.75,High
+HDFC Top 100 Fund,2023-04-02,102.84,-1.85,Medium
+HDFC Top 100 Fund,2023-04-03,102.49,-1.46,Low
+HDFC Top 100 Fund,2023-04-04,102.74,-1.95,High
+HDFC Top 100 Fund,2023-04-05,103.07,-1.7,High
+HDFC Top 100 Fund,2023-04-06,104.74,0.77,High
+HDFC Top 100 Fund,2023-04-07,105.63,0.14,Low
+HDFC Top 100 Fund,2023-04-08,106.13,1,Medium
+HDFC Top 100 Fund,2023-04-09,106.18,1.65,Low
+HDFC Top 100 Fund,2023-04-10,106.24,0.34,Medium
+ICICI Prudential Equity Fund,2023-01-01,100.62,1.2,High
+ICICI Prudential Equity Fund,2023-01-02,100.09,1.3,Low
+ICICI Prudential Equity Fund,2023-01-03,98.81,-1.25,High
+ICICI Prudential Equity Fund,2023-01-04,97.51,-1.06,High
+ICICI Prudential Equity Fund,2023-01-05,97.56,0.54,High
+ICICI Prudential Equity Fund,2023-01-06,97.07,1.63,High
+ICICI Prudential Equity Fund,2023-01-07,94.92,-0.74,Medium
+ICICI Prudential Equity Fund,2023-01-08,95.43,0.35,Low
+ICICI Prudential Equity Fund,2023-01-09,94.22,0.73,High
+ICICI Prudential Equity Fund,2023-01-10,93.06,-0.19,Medium
+ICICI Prudential Equity Fund,2023-01-11,93.01,0.86,Low
+ICICI Prudential Equity Fund,2023-01-12,92.11,1.6,Low
+ICICI Prudential Equity Fund,2023-01-13,92.24,0.5,Low
+ICICI Prudential Equity Fund,2023-01-14,94.21,0.16,Low
+ICICI Prudential Equity Fund,2023-01-15,93.83,-0.25,High
+ICICI Prudential Equity Fund,2023-01-16,92.77,0.31,High
+ICICI Prudential Equity Fund,2023-01-17,92.95,-0.58,Medium
+ICICI Prudential Equity Fund,2023-01-18,92.18,-0.43,Medium
+ICICI Prudential Equity Fund,2023-01-19,92.2,0.13,Medium
+ICICI Prudential Equity Fund,2023-01-20,92.52,-1.73,Low
+ICICI Prudential Equity Fund,2023-01-21,92.48,-1.08,Low
+ICICI Prudential Equity Fund,2023-01-22,92.54,0.17,High
+ICICI Prudential Equity Fund,2023-01-23,92.73,-0.27,Low
+ICICI Prudential Equity Fund,2023-01-24,94.33,-0.67,Low
+ICICI Prudential Equity Fund,2023-01-25,94.07,0.92,Low
+ICICI Prudential Equity Fund,2023-01-26,94.2,0.77,Medium
+ICICI Prudential Equity Fund,2023-01-27,95.07,-1.33,Medium
+ICICI Prudential Equity Fund,2023-01-28,95.54,1.51,High
+ICICI Prudential Equity Fund,2023-01-29,95.18,-0.02,Low
+ICICI Prudential Equity Fund,2023-01-30,96.08,0.97,Low
+ICICI Prudential Equity Fund,2023-01-31,95.21,0.29,High
+ICICI Prudential Equity Fund,2023-02-01,94.99,1.99,Low
+ICICI Prudential Equity Fund,2023-02-02,94.21,1.01,Low
+ICICI Prudential Equity Fund,2023-02-03,94.79,0.83,Medium
+ICICI Prudential Equity Fund,2023-02-04,95.98,1.11,High
+ICICI Prudential Equity Fund,2023-02-05,96.2,-1.43,High
+ICICI Prudential Equity Fund,2023-02-06,96.28,-1.18,High
+ICICI Prudential Equity Fund,2023-02-07,95.4,0.86,High
+ICICI Prudential Equity Fund,2023-02-08,94.7,-0.02,Medium
+ICICI Prudential Equity Fund,2023-02-09,93.51,1.02,Medium
+ICICI Prudential Equity Fund,2023-02-10,91.33,-1.59,Low
+ICICI Prudential Equity Fund,2023-02-11,90.94,0.15,Low
+ICICI Prudential Equity Fund,2023-02-12,90.64,-0.48,Low
+ICICI Prudential Equity Fund,2023-02-13,92.82,-0.17,Low
+ICICI Prudential Equity Fund,2023-02-14,94.38,0.42,Medium
+ICICI Prudential Equity Fund,2023-02-15,94.93,0.01,High
+ICICI Prudential Equity Fund,2023-02-16,97.02,0.16,Medium
+ICICI Prudential Equity Fund,2023-02-17,98.41,-0.05,Low
+ICICI Prudential Equity Fund,2023-02-18,96.4,-0.36,Medium
+ICICI Prudential Equity Fund,2023-02-19,97.47,1.09,High
+ICICI Prudential Equity Fund,2023-02-20,98.18,-1.95,High
+ICICI Prudential Equity Fund,2023-02-21,97.89,0.39,Medium
+ICICI Prudential Equity Fund,2023-02-22,96.48,0.26,Medium
+ICICI Prudential Equity Fund,2023-02-23,97.07,0.86,Medium
+ICICI Prudential Equity Fund,2023-02-24,94.99,0.4,Low
+ICICI Prudential Equity Fund,2023-02-25,94.97,1.31,Medium
+ICICI Prudential Equity Fund,2023-02-26,94.35,1.84,Medium
+ICICI Prudential Equity Fund,2023-02-27,93.09,-0.63,Medium
+ICICI Prudential Equity Fund,2023-02-28,94.28,-1.09,High
+ICICI Prudential Equity Fund,2023-03-01,94.24,-0.31,High
+ICICI Prudential Equity Fund,2023-03-02,94.42,-0.85,Low
+ICICI Prudential Equity Fund,2023-03-03,95.32,0.46,Low
+ICICI Prudential Equity Fund,2023-03-04,95.32,1.65,High
+ICICI Prudential Equity Fund,2023-03-05,95.77,-1.44,High
+ICICI Prudential Equity Fund,2023-03-06,96.58,-1.6,High
+ICICI Prudential Equity Fund,2023-03-07,97.15,-0.98,Medium
+ICICI Prudential Equity Fund,2023-03-08,97.44,0.9,Medium
+ICICI Prudential Equity Fund,2023-03-09,99.22,0.37,High
+ICICI Prudential Equity Fund,2023-03-10,100.46,-1.59,Medium
+ICICI Prudential Equity Fund,2023-03-11,100.37,1.68,Medium
+ICICI Prudential Equity Fund,2023-03-12,99.46,1.16,Low
+ICICI Prudential Equity Fund,2023-03-13,100.1,-1.91,High
+ICICI Prudential Equity Fund,2023-03-14,100.32,0.61,High
+ICICI Prudential Equity Fund,2023-03-15,102.03,1.08,Medium
+ICICI Prudential Equity Fund,2023-03-16,103.02,-0.5,High
+ICICI Prudential Equity Fund,2023-03-17,103.78,-1.72,Low
+ICICI Prudential Equity Fund,2023-03-18,103.79,-1.69,Low
+ICICI Prudential Equity Fund,2023-03-19,102.92,-1.58,Low
+ICICI Prudential Equity Fund,2023-03-20,102.72,1.36,High
+ICICI Prudential Equity Fund,2023-03-21,103.2,1.64,High
+ICICI Prudential Equity Fund,2023-03-22,101.47,-1.51,High
+ICICI Prudential Equity Fund,2023-03-23,102.71,-1.06,High
+ICICI Prudential Equity Fund,2023-03-24,104.78,-1.34,High
+ICICI Prudential Equity Fund,2023-03-25,102.83,-1.25,Low
+ICICI Prudential Equity Fund,2023-03-26,101.43,1.35,Medium
+ICICI Prudential Equity Fund,2023-03-27,101.66,-0.67,Low
+ICICI Prudential Equity Fund,2023-03-28,101.08,-0.75,High
+ICICI Prudential Equity Fund,2023-03-29,101.34,-1.09,Low
+ICICI Prudential Equity Fund,2023-03-30,101.27,0.43,High
+ICICI Prudential Equity Fund,2023-03-31,100.24,-0.48,High
+ICICI Prudential Equity Fund,2023-04-01,101.53,0.98,Low
+ICICI Prudential Equity Fund,2023-04-02,102,-1.18,High
+ICICI Prudential Equity Fund,2023-04-03,101.44,1.15,Medium
+ICICI Prudential Equity Fund,2023-04-04,102.94,0.41,High
+ICICI Prudential Equity Fund,2023-04-05,102.43,-1.54,Medium
+ICICI Prudential Equity Fund,2023-04-06,101.19,-0.34,Medium
+ICICI Prudential Equity Fund,2023-04-07,101.37,1.45,High
+ICICI Prudential Equity Fund,2023-04-08,101.73,1.69,Low
+ICICI Prudential Equity Fund,2023-04-09,102.26,-0.14,Medium
+ICICI Prudential Equity Fund,2023-04-10,102.96,-0.08,Low
+Axis Growth Opportunities Fund,2023-01-01,98.31,2,Low
+Axis Growth Opportunities Fund,2023-01-02,97.41,0.22,Medium
+Axis Growth Opportunities Fund,2023-01-03,97.64,-0.11,High
+Axis Growth Opportunities Fund,2023-01-04,96.92,-0.75,Low
+Axis Growth Opportunities Fund,2023-01-05,97.61,-1.52,High
+Axis Growth Opportunities Fund,2023-01-06,98.08,0.92,High
+Axis Growth Opportunities Fund,2023-01-07,99.44,-1.23,Low
+Axis Growth Opportunities Fund,2023-01-08,100.4,-1.54,Low
+Axis Growth Opportunities Fund,2023-01-09,100.63,-0.31,High
+Axis Growth Opportunities Fund,2023-01-10,101.38,1.18,Low
+Axis Growth Opportunities Fund,2023-01-11,102.38,0.98,Medium
+Axis Growth Opportunities Fund,2023-01-12,101.88,-1.78,Medium
+Axis Growth Opportunities Fund,2023-01-13,101.55,-0.18,Low
+Axis Growth Opportunities Fund,2023-01-14,101.45,0.09,High
+Axis Growth Opportunities Fund,2023-01-15,100.97,0.58,Low
+Axis Growth Opportunities Fund,2023-01-16,101.99,0.6,Low
+Axis Growth Opportunities Fund,2023-01-17,101.36,-0.54,High
+Axis Growth Opportunities Fund,2023-01-18,102.61,0.24,High
+Axis Growth Opportunities Fund,2023-01-19,102.25,-0.08,Medium
+Axis Growth Opportunities Fund,2023-01-20,102.72,1.54,High
+Axis Growth Opportunities Fund,2023-01-21,102.89,0.12,Medium
+Axis Growth Opportunities Fund,2023-01-22,101.91,-0.24,High
+Axis Growth Opportunities Fund,2023-01-23,101.89,-0.38,Low
+Axis Growth Opportunities Fund,2023-01-24,102.22,0.29,Medium
+Axis Growth Opportunities Fund,2023-01-25,102.16,1.22,Medium
+Axis Growth Opportunities Fund,2023-01-26,100.82,0.15,Medium
+Axis Growth Opportunities Fund,2023-01-27,102.52,0.65,Low
+Axis Growth Opportunities Fund,2023-01-28,102.61,0.95,Low
+Axis Growth Opportunities Fund,2023-01-29,101.81,0.08,Low
+Axis Growth Opportunities Fund,2023-01-30,103.43,-0.29,Low
+Axis Growth Opportunities Fund,2023-01-31,104.05,1.51,Low
+Axis Growth Opportunities Fund,2023-02-01,102.85,-0.33,Medium
+Axis Growth Opportunities Fund,2023-02-02,101.8,-0.15,Low
+Axis Growth Opportunities Fund,2023-02-03,101.58,1.96,Medium
+Axis Growth Opportunities Fund,2023-02-04,101.88,-2,Low
+Axis Growth Opportunities Fund,2023-02-05,102.5,-1.26,High
+Axis Growth Opportunities Fund,2023-02-06,103.45,-0.46,Medium
+Axis Growth Opportunities Fund,2023-02-07,103.99,1.73,High
+Axis Growth Opportunities Fund,2023-02-08,105.34,-1.72,Medium
+Axis Growth Opportunities Fund,2023-02-09,105.47,-1.96,High
+Axis Growth Opportunities Fund,2023-02-10,104.71,-1.79,Low
+Axis Growth Opportunities Fund,2023-02-11,104.7,-1.65,Low
+Axis Growth Opportunities Fund,2023-02-12,104.63,-1.85,Low
+Axis Growth Opportunities Fund,2023-02-13,102.06,-0.08,Medium
+Axis Growth Opportunities Fund,2023-02-14,101.49,0.32,High
+Axis Growth Opportunities Fund,2023-02-15,101.81,-0.91,Low
+Axis Growth Opportunities Fund,2023-02-16,101.38,-0.41,High
+Axis Growth Opportunities Fund,2023-02-17,100.74,-1.63,High
+Axis Growth Opportunities Fund,2023-02-18,101.65,-0.65,Low
+Axis Growth Opportunities Fund,2023-02-19,100.73,0.09,Low
+Axis Growth Opportunities Fund,2023-02-20,101.44,0.93,High
+Axis Growth Opportunities Fund,2023-02-21,100.11,-1.99,Low
+Axis Growth Opportunities Fund,2023-02-22,102.87,-0.13,Low
+Axis Growth Opportunities Fund,2023-02-23,102.66,-0.81,Low
+Axis Growth Opportunities Fund,2023-02-24,102.33,1.41,Medium
+Axis Growth Opportunities Fund,2023-02-25,103.48,0.86,High
+Axis Growth Opportunities Fund,2023-02-26,103.06,0.36,High
+Axis Growth Opportunities Fund,2023-02-27,104.51,-0.89,Medium
+Axis Growth Opportunities Fund,2023-02-28,104.88,1.64,High
+Axis Growth Opportunities Fund,2023-03-01,104.77,-1.82,Low
+Axis Growth Opportunities Fund,2023-03-02,104.54,-1.56,High
+Axis Growth Opportunities Fund,2023-03-03,105.75,-0.43,Low
+Axis Growth Opportunities Fund,2023-03-04,105.98,-1.5,Medium
+Axis Growth Opportunities Fund,2023-03-05,106.41,1.83,Low
+Axis Growth Opportunities Fund,2023-03-06,106.95,1.19,High
+Axis Growth Opportunities Fund,2023-03-07,107.09,-0.96,High
+Axis Growth Opportunities Fund,2023-03-08,107.61,0.35,High
+Axis Growth Opportunities Fund,2023-03-09,107.49,1.93,Medium
+Axis Growth Opportunities Fund,2023-03-10,107.44,1.54,Medium
+Axis Growth Opportunities Fund,2023-03-11,106.32,0.4,High
+Axis Growth Opportunities Fund,2023-03-12,106.62,1.61,Low
+Axis Growth Opportunities Fund,2023-03-13,104.9,1.96,Medium
+Axis Growth Opportunities Fund,2023-03-14,105.18,0.97,High
+Axis Growth Opportunities Fund,2023-03-15,104.9,-1.74,High
+Axis Growth Opportunities Fund,2023-03-16,105.27,-0.39,Medium
+Axis Growth Opportunities Fund,2023-03-17,104.22,1.35,Medium
+Axis Growth Opportunities Fund,2023-03-18,102.11,-1.08,Medium
+Axis Growth Opportunities Fund,2023-03-19,101.75,1.32,Low
+Axis Growth Opportunities Fund,2023-03-20,100.71,-1.52,Low
+Axis Growth Opportunities Fund,2023-03-21,98.93,-1.81,High
+Axis Growth Opportunities Fund,2023-03-22,99.7,-0.46,Medium
+Axis Growth Opportunities Fund,2023-03-23,101.3,-1.85,Low
+Axis Growth Opportunities Fund,2023-03-24,100.5,1.83,Medium
+Axis Growth Opportunities Fund,2023-03-25,100.42,1.3,High
+Axis Growth Opportunities Fund,2023-03-26,100.12,1.2,Low
+Axis Growth Opportunities Fund,2023-03-27,99.46,0.52,Low
+Axis Growth Opportunities Fund,2023-03-28,100.12,-1.13,Low
+Axis Growth Opportunities Fund,2023-03-29,101.13,0.07,High
+Axis Growth Opportunities Fund,2023-03-30,100.26,0.39,Medium
+Axis Growth Opportunities Fund,2023-03-31,100.31,0.1,Low
+Axis Growth Opportunities Fund,2023-04-01,101.59,-0.96,High
+Axis Growth Opportunities Fund,2023-04-02,102.28,0.06,Medium
+Axis Growth Opportunities Fund,2023-04-03,103.12,-0.04,High
+Axis Growth Opportunities Fund,2023-04-04,104.49,1.99,Medium
+Axis Growth Opportunities Fund,2023-04-05,105.84,1.59,High
+Axis Growth Opportunities Fund,2023-04-06,106.87,-0.15,Medium
+Axis Growth Opportunities Fund,2023-04-07,107.02,0.49,Low
+Axis Growth Opportunities Fund,2023-04-08,106.63,0.99,Medium
+Axis Growth Opportunities Fund,2023-04-09,106.74,-1.86,High
+Axis Growth Opportunities Fund,2023-04-10,106.2,1.58,High
+Kotak Emerging Equity Fund,2023-01-01,100.18,1.26,High
+Kotak Emerging Equity Fund,2023-01-02,100.58,-1.68,Medium
+Kotak Emerging Equity Fund,2023-01-03,100.4,1.58,High
+Kotak Emerging Equity Fund,2023-01-04,99.99,0.19,Low
+Kotak Emerging Equity Fund,2023-01-05,99.63,1.27,Medium
+Kotak Emerging Equity Fund,2023-01-06,99.8,-0.19,Medium
+Kotak Emerging Equity Fund,2023-01-07,97.99,0.57,Medium
+Kotak Emerging Equity Fund,2023-01-08,98.96,0.11,Low
+Kotak Emerging Equity Fund,2023-01-09,98.48,0.93,High
+Kotak Emerging Equity Fund,2023-01-10,98.61,-1.67,Low
+Kotak Emerging Equity Fund,2023-01-11,98.97,-1.76,Medium
+Kotak Emerging Equity Fund,2023-01-12,98.45,-1.01,Low
+Kotak Emerging Equity Fund,2023-01-13,98.32,-1.36,Low
+Kotak Emerging Equity Fund,2023-01-14,96.28,1.49,High
+Kotak Emerging Equity Fund,2023-01-15,97.01,-1.12,High
+Kotak Emerging Equity Fund,2023-01-16,98.09,1.9,Medium
+Kotak Emerging Equity Fund,2023-01-17,96.39,-0.65,Low
+Kotak Emerging Equity Fund,2023-01-18,95.99,-1.27,Low
+Kotak Emerging Equity Fund,2023-01-19,94.76,1.16,High
+Kotak Emerging Equity Fund,2023-01-20,94.58,0.63,Low
+Kotak Emerging Equity Fund,2023-01-21,95.23,-0.01,Low
+Kotak Emerging Equity Fund,2023-01-22,96.22,0.22,Low
+Kotak Emerging Equity Fund,2023-01-23,97.34,0.88,High
+Kotak Emerging Equity Fund,2023-01-24,98.65,-1.09,Medium
+Kotak Emerging Equity Fund,2023-01-25,98.43,1.99,Medium
+Kotak Emerging Equity Fund,2023-01-26,97.28,1.9,Low
+Kotak Emerging Equity Fund,2023-01-27,97.16,0.6,Medium
+Kotak Emerging Equity Fund,2023-01-28,97.8,-1.2,High
+Kotak Emerging Equity Fund,2023-01-29,96.57,0.72,High
+Kotak Emerging Equity Fund,2023-01-30,98.23,-1.71,Medium
+Kotak Emerging Equity Fund,2023-01-31,99.13,-1.88,Medium
+Kotak Emerging Equity Fund,2023-02-01,98.92,-0.97,Low
+Kotak Emerging Equity Fund,2023-02-02,98.21,-0.15,Medium
+Kotak Emerging Equity Fund,2023-02-03,97.54,1.47,Low
+Kotak Emerging Equity Fund,2023-02-04,97.62,0.91,Low
+Kotak Emerging Equity Fund,2023-02-05,97.39,0.97,High
+Kotak Emerging Equity Fund,2023-02-06,98.34,-0.3,High
+Kotak Emerging Equity Fund,2023-02-07,97.99,-0.62,High
+Kotak Emerging Equity Fund,2023-02-08,98.5,-0.52,High
+Kotak Emerging Equity Fund,2023-02-09,98.47,1.95,Medium
+Kotak Emerging Equity Fund,2023-02-10,98.74,-1.84,High
+Kotak Emerging Equity Fund,2023-02-11,98.51,1.47,Medium
+Kotak Emerging Equity Fund,2023-02-12,99.22,0.31,High
+Kotak Emerging Equity Fund,2023-02-13,99.94,-0.25,Medium
+Kotak Emerging Equity Fund,2023-02-14,100.4,0.9,Low
+Kotak Emerging Equity Fund,2023-02-15,101.01,-0.05,Medium
+Kotak Emerging Equity Fund,2023-02-16,100.06,1.49,Medium
+Kotak Emerging Equity Fund,2023-02-17,100.39,1.6,High
+Kotak Emerging Equity Fund,2023-02-18,101.64,-0.31,Medium
+Kotak Emerging Equity Fund,2023-02-19,102.13,-0.89,Low
+Kotak Emerging Equity Fund,2023-02-20,101.1,0.37,Low
+Kotak Emerging Equity Fund,2023-02-21,101.05,1.65,High
+Kotak Emerging Equity Fund,2023-02-22,101.42,-1.16,Low
+Kotak Emerging Equity Fund,2023-02-23,100.66,0.49,Medium
+Kotak Emerging Equity Fund,2023-02-24,99.31,0.53,Low
+Kotak Emerging Equity Fund,2023-02-25,98.99,0.93,High
+Kotak Emerging Equity Fund,2023-02-26,98.25,-1.47,Medium
+Kotak Emerging Equity Fund,2023-02-27,98.23,0.86,High
+Kotak Emerging Equity Fund,2023-02-28,96.64,1.64,Medium
+Kotak Emerging Equity Fund,2023-03-01,97.21,-1.28,Low
+Kotak Emerging Equity Fund,2023-03-02,96.57,-1.05,High
+Kotak Emerging Equity Fund,2023-03-03,97.57,1.89,High
+Kotak Emerging Equity Fund,2023-03-04,97.29,-1.28,Medium
+Kotak Emerging Equity Fund,2023-03-05,97.27,1.42,High
+Kotak Emerging Equity Fund,2023-03-06,97.09,-0.03,Medium
+Kotak Emerging Equity Fund,2023-03-07,96.41,-1.01,Medium
+Kotak Emerging Equity Fund,2023-03-08,98.88,1.48,Medium
+Kotak Emerging Equity Fund,2023-03-09,98.38,-0.22,Medium
+Kotak Emerging Equity Fund,2023-03-10,99.41,0.06,Low
+Kotak Emerging Equity Fund,2023-03-11,98.31,-0.56,Medium
+Kotak Emerging Equity Fund,2023-03-12,98.68,0.37,High
+Kotak Emerging Equity Fund,2023-03-13,99.16,-1.35,Low
+Kotak Emerging Equity Fund,2023-03-14,99.14,-0.44,High
+Kotak Emerging Equity Fund,2023-03-15,98.57,1.88,Low
+Kotak Emerging Equity Fund,2023-03-16,98.3,-0.97,Medium
+Kotak Emerging Equity Fund,2023-03-17,97.9,0.63,Low
+Kotak Emerging Equity Fund,2023-03-18,100.3,-0.7,Low
+Kotak Emerging Equity Fund,2023-03-19,100.28,1.09,High
+Kotak Emerging Equity Fund,2023-03-20,100.81,-1.48,High
+Kotak Emerging Equity Fund,2023-03-21,102.59,1.88,Medium
+Kotak Emerging Equity Fund,2023-03-22,101.71,-0.18,Low
+Kotak Emerging Equity Fund,2023-03-23,101.75,-1.06,Low
+Kotak Emerging Equity Fund,2023-03-24,101.48,-1.71,Low
+Kotak Emerging Equity Fund,2023-03-25,101.39,-1.32,Medium
+Kotak Emerging Equity Fund,2023-03-26,101.21,0.08,Medium
+Kotak Emerging Equity Fund,2023-03-27,100.48,-0.65,Medium
+Kotak Emerging Equity Fund,2023-03-28,100.68,1.32,Medium
+Kotak Emerging Equity Fund,2023-03-29,99.62,-0.28,Medium
+Kotak Emerging Equity Fund,2023-03-30,100.6,-1.01,High
+Kotak Emerging Equity Fund,2023-03-31,101.23,0.47,Low
+Kotak Emerging Equity Fund,2023-04-01,100.73,0.83,Low
+Kotak Emerging Equity Fund,2023-04-02,100.29,-1.33,Low
+Kotak Emerging Equity Fund,2023-04-03,100.56,-1.33,Low
+Kotak Emerging Equity Fund,2023-04-04,99.77,-1.85,Low
+Kotak Emerging Equity Fund,2023-04-05,101.58,0.95,Low
+Kotak Emerging Equity Fund,2023-04-06,101.94,0.66,Low
+Kotak Emerging Equity Fund,2023-04-07,102.33,-0.1,Low
+Kotak Emerging Equity Fund,2023-04-08,103.01,1.38,High
+Kotak Emerging Equity Fund,2023-04-09,102.43,1.22,Low
+Kotak Emerging Equity Fund,2023-04-10,103.52,0.34,High
